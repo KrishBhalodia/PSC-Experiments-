@@ -1,3 +1,11 @@
+
+
+/*NAME : Krish Jayeshbhai Bhalodia 
+INSTITUTE : DDU 
+DIV : IT F3
+ROLL NO. : IT 146 */
+      
+      
 //Implement Exponent function using recursive logic.(exp(x,y)=x^y)
 #include <stdio.h>
 int exponent(int x, int y)
