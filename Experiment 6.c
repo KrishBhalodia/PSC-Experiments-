@@ -1,3 +1,11 @@
+
+
+/*NAME : Krish Jayeshbhai Bhalodia 
+INSTITUTE : DDU 
+DIV : IT F3
+ROLL NO. : IT 146 */
+      
+      
 //WAP that will read two strings(w/o using strcmp() function)
 //If given two strings are same then print "Given strings are same"
 //If given two strings are not same then print "Given strings are not same"
