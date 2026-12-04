@@ -1,3 +1,11 @@
+
+
+/*NAME : Krish Jayeshbhai Bhalodia 
+INSTITUTE : DDU 
+DIV : IT F3
+ROLL NO. : IT 146 */
+      
+      
 //WAP to convert the temparature unit from Fahrenhit to Celsius using the formula °C =(°F- 32)/1.8
 #include<stdio.h>
 int main()
