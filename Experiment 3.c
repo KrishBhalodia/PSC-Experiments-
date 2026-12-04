@@ -1,3 +1,11 @@
+
+
+/*NAME : Krish Jayeshbhai Bhalodia 
+INSTITUTE : DDU 
+DIV : IT F3
+ROLL NO. : IT 146 */
+      
+      
 //WAP to determine whether input num. is odd or even. Display appropriate message.
 
 #include <stdio.h>
